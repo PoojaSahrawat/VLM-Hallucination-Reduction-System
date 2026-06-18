@@ -1,0 +1,15 @@
+transformers
+accelerate
+bitsandbytes
+peft
+gradio
+pycocotools
+spacy
+tqdm
+scipy
+scikit-learn
+matplotlib
+requests
+Pillow
+torch
+torchvision
